@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ürünler - BilişimTekstil</title>
+    <link rel="stylesheet" href="s.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="Menü">
+            <div class="logo">
+                <h1>BilişimTekstil</h1>
+            </div>
+            <div class="Aramamotoru">
+                <input type="text" placeholder="Ürün arayın...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="Anasayfa.html" class="Anasayfa">Anasayfa</a></li>
+                    <li><a href="ürünler.html">Ürünler</a></li>
+                    <li><a href="iletişim.html">İletişim</a></li>
+                    <li><a href="Sepet.html"><i class="fas fa-shopping-cart"></i> Sepet</a></li>
+                    <li><i class="fa-solid fa-circle-user"><a href="profil.html"> Profilim</i></li></a>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="products-section">
+        <div class="Menü">
+            <h2 class="Başlık3">Ürünler</h2>
+            
+            <div class="products-container">
+                <div class="filters">
+                    <h3>Filtreler</h3>
+                    
+                    <div class="filter-group">
+                        <h4>Kategoriler</h4>
+                        <ul>
+                            <li><input type="checkbox" id="cat-1"><label for="cat-1">Kadın</label></li>
+                            <li><input type="checkbox" id="cat-2"><label for="cat-2">Erkek</label></li>
+                            <li><input type="checkbox" id="cat-3"><label for="cat-3">Çocuk</label></li>
+                            <li><input type="checkbox" id="cat-4"><label for="cat-4">Ev Tekstili</label></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h4>Fiyat Aralığı</h4>
+                        <div class="price-slider">
+                            <input type="range" min="0" max="1000" value="500">
+                            <div class="price-range">
+                                <span>0 TL</span>
+                                <span>500 TL</span>
+                                <span>1000 TL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    
+                    <div class="filter-group">
+                        <h4>Beden</h4>
+                        <div class="size-options">
+                            <span class="size-option">XS</span>
+                            <span class="size-option">S</span>
+                            <span class="size-option">M</span>
+                            <span class="size-option">L</span>
+                            <span class="size-option">XL</span>
+                            <span class="size-option">XXL</span>
+                        </div>
+                    </div>
+                    
+                    <button class="button button4">Filtreleri Uygula</button>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <center><img src="indir (3).jpeg" alt="Ürün 1"></center>
+                        <h3>Pamuklu T-shirt</h3>
+                        <p class="price">199.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <center><img src="10757083529266.jpg" alt="Ürün 2"></center>
+                        <h3>Slim Fit Kot Pantolon</h3>
+                        <p class="price">299.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <center><img src="images (2).jpeg" alt="Ürün 3"></center>
+                        <h3>Triko Kazak</h3>
+                        <p class="price">249.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <center><img src="indir (6).jpeg" alt="Ürün 4"></center>
+                        <h3>Keten Gömlek</h3>
+                        <p class="price">179.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <center><img src="images (3).jpeg" alt="Ürün 5"></center>
+                        <h3>Kapüşonlu Sweatshirt</h3>
+                        <p class="price">229.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <center><img src="indir (9).jpeg" alt="Ürün 6"></center>
+                        <h3>Desenli Elbise</h3>
+                        <p class="price">349.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <center><img src="indir (10).jpeg" alt="Ürün 7"></center>
+                        <h3>Spor Ayakkabı</h3>
+                        <p class="price">399.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                    
+                    <div class="product-card">
+                        <center><img src="indir (12).jpeg" alt="Ürün 8"></center>
+                        <h3>Denim Ceket</h3>
+                        <p class="price">429.99 TL</p>
+                        <button class="button add-to-cart">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+            
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="Menü">
+            <div class="altbaşlık">
+                <div class="altbaşlık2">
+                    <h3>ModaTekstil</h3>
+                    <p>Kaliteli tekstil ürünleri için doğru adres.</p>
+                </div>
+                <div class="altbaşlık2">
+                    <h3>Hızlı Linkler</h3>
+                    <ul>
+                        <li><a href="Anasayfa.html">Anasayfa</a></li>
+                        <li><a href="ürünler.html">Ürünler</a></li>
+                        <li><a href="about.html">Hakkımızda</a></li>
+                        <li><a href="iletişim.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="altbaşlık2">
+                    <h3>İletişim</h3>
+                    <p>Email: info@modatekstil.com</p>
+                    <p>Tel: +90 (212) 123 45 67</p>
+                </div>
+                <div class="altbaşlık2">
+                    <h3>Takip Edin</h3>
+                    <div class="sosyalmedya">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="kopya">
+                <p>&copy; 2025 ModaTekstil. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="l.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profilim - BilişimTekstil</title>
+    <link rel="stylesheet" href="s.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="Menü">
+            <div class="logo">
+                <h1>BilişimTekstil</h1>
+            </div>
+            <div class="Aramamotoru">
+                <input type="text" placeholder="Ürün arayın...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="Anasayfa.html" class="active">Anasayfa</a></li>
+                    <li><a href="ürünler.html">Ürünler</a></li>
+                    <li><a href="iletişim.html">İletişim</a></li>
+                    <li><a href="Sepet.html"><i class="fas fa-shopping-cart"></i> Sepet</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="profil">
+        <div class="Menü">
+            <h2 class="Başlık3">Hesabım</h2>
+            
+            <div class="profil2">
+                <div class="profil3">
+                    <div class="profil4">
+                        <div class="profil5">
+                            <img src="image.png" alt="Profil Fotoğrafı">
+                        </div>
+                        <div class="profiladı">
+                            <h3>Awsan Al- hadhaq</h3>
+                            <p>awsanalhadhaq@gmail.com</p>
+                        </div>
+                    </div>
+                    <ul class="profilmenü">
+                        <li class="active"><a href="#"><i class="fas fa-user"></i> Profil Bilgileri</a></li>
+                        <li><a href="#"><i class="fas fa-shopping-bag"></i> Siparişlerim</a></li>
+                        <li><a href="#"><i class="fas fa-heart"></i> Favorilerim</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Adreslerim</a></li>
+                        <li><a href="#"><i class="fas fa-credit-card"></i> Ödeme Yöntemlerim</a></li>
+                        <li><a href="#"><i class="fas fa-sign-out-alt"></i> Çıkış Yap</a></li>
+                    </ul>
+                </div>
+                
+                <div class="profil6">
+                    <div class="content-section active" id="profile-info">
+                        <h3>Profil Bilgileri</h3>
+                        <form class="profile-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="profile-first-name">Ad</label>
+                                    <input type="text" id="profile-first-name" value="Awsan" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profile-last-name">Soyad</label>
+                                    <input type="text" id="profile-last-name" value="Al-haqhaq" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="profile-email">Email</label>
+                                <input type="email" id="profile-email" value="awsanalhadhaq@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="profile-phone">Telefon</label>
+                                <input type="tel" id="profile-phone" value="0555 123 45 67" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="profile-birth-date">Doğum Tarihi</label>
+                                <input type="date" id="profile-birth-date" value="1990-01-15">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="profile-password">Yeni Şifre</label>
+                                    <input type="password" id="profile-password">
+                                </div>
+                                <div class="form-group">
+                                    <label for="profile-password-confirm">Şifre Tekrar</label>
+                                    <input type="password" id="profile-password-confirm">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <button type="submit" class="button">Değişiklikleri Kaydet</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="Menü">
+            <div class="altbaşlık">
+                <div class="altbaşlık2">
+                    <h3>ModaTekstil</h3>
+                    <p>Kaliteli tekstil ürünleri için doğru adres.</p>
+                </div>
+                <div class="altbaşlık2">
+                    <h3>Hızlı Linkler</h3>
+                    <ul>
+                        <li><a href="Anasayfa.html">Anasayfa</a></li>
+                        <li><a href="ürünler.html">Ürünler</a></li>
+                        <li><a href="about.html">Hakkımızda</a></li>
+                        <li><a href="iletişim.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="altbaşlık2">
+                    <h3>İletişim</h3>
+                    <p>Email: info@modatekstil.com</p>
+                    <p>Tel: +90 (212) 123 45 67</p>
+                </div>
+                <div class="altbaşlık2">
+                    <h3>Takip Edin</h3>
+                    <div class="sosyalmedya">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="kopya">
+                <p>&copy; 2025 ModaTekstil. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="l.js"></script>
+</body>
+</html>
